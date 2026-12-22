@@ -83,7 +83,7 @@
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio) - OBS Studio - Free and open source software for live streaming and screen recording
 - [uclouvain/openjpeg](https://github.com/uclouvain/openjpeg) - Official repository of the OpenJPEG project
 - [flipperdevices/flipperzero-game-engine](https://github.com/flipperdevices/flipperzero-game-engine) - 
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates wi
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVGL XML using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime
 - [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
 - [ascent12/drm_doc](https://github.com/ascent12/drm_doc) - How to write a Linux DRM application
 - [audulus/vger](https://github.com/audulus/vger) - 2D GPU renderer for dynamic UIs
